@@ -1,0 +1,72 @@
+{
+  "pots": [
+    {
+      "id": 1, "name": "Bombo 1", "description": "Los mejores del mundo", "color": "#FFD700",
+      "teams": [
+        { "id": "ger", "name": "Alemania",      "flag": "🇩🇪", "isoCode": "de",     "group": "Grupo E" },
+        { "id": "arg", "name": "Argentina",     "flag": "🇦🇷", "isoCode": "ar",     "group": "Grupo J" },
+        { "id": "fra", "name": "Francia",       "flag": "🇫🇷", "isoCode": "fr",     "group": "Grupo I" },
+        { "id": "esp", "name": "España",        "flag": "🇪🇸", "isoCode": "es",     "group": "Grupo H" },
+        { "id": "eng", "name": "Inglaterra",    "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "isoCode": "gb-eng", "group": "Grupo L" },
+        { "id": "por", "name": "Portugal",      "flag": "🇵🇹", "isoCode": "pt",     "group": "Grupo K" },
+        { "id": "bra", "name": "Brasil",        "flag": "🇧🇷", "isoCode": "br",     "group": "Grupo C" },
+        { "id": "ned", "name": "Países Bajos",  "flag": "🇳🇱", "isoCode": "nl",     "group": "Grupo F" },
+        { "id": "bel", "name": "Bélgica",       "flag": "🇧🇪", "isoCode": "be",     "group": "Grupo G" },
+        { "id": "cro", "name": "Croacia",       "flag": "🇭🇷", "isoCode": "hr",     "group": "Grupo L" },
+        { "id": "col", "name": "Colombia",      "flag": "🇨🇴", "isoCode": "co",     "group": "Grupo K" },
+        { "id": "mar", "name": "Marruecos",     "flag": "🇲🇦", "isoCode": "ma",     "group": "Grupo C" }
+      ]
+    },
+    {
+      "id": 2, "name": "Bombo 2", "description": "Selecciones de alto rendimiento", "color": "#C0C0C0",
+      "teams": [
+        { "id": "sen", "name": "Senegal",        "flag": "🇸🇳", "isoCode": "sn", "group": "Grupo I" },
+        { "id": "mex", "name": "México",         "flag": "🇲🇽", "isoCode": "mx", "group": "Grupo A" },
+        { "id": "usa", "name": "Estados Unidos", "flag": "🇺🇸", "isoCode": "us", "group": "Grupo D" },
+        { "id": "uru", "name": "Uruguay",        "flag": "🇺🇾", "isoCode": "uy", "group": "Grupo H" },
+        { "id": "jpn", "name": "Japón",          "flag": "🇯🇵", "isoCode": "jp", "group": "Grupo F" },
+        { "id": "swi", "name": "Suiza",          "flag": "🇨🇭", "isoCode": "ch", "group": "Grupo B" },
+        { "id": "ecu", "name": "Ecuador",        "flag": "🇪🇨", "isoCode": "ec", "group": "Grupo E" },
+        { "id": "nor", "name": "Noruega",        "flag": "🇳🇴", "isoCode": "no", "group": "Grupo I" },
+        { "id": "swe", "name": "Suecia",         "flag": "🇸🇪", "isoCode": "se", "group": "Grupo F" },
+        { "id": "aut", "name": "Austria",        "flag": "🇦🇹", "isoCode": "at", "group": "Grupo J" },
+        { "id": "tur", "name": "Turquía",        "flag": "🇹🇷", "isoCode": "tr", "group": "Grupo D" },
+        { "id": "kor", "name": "Corea del Sur",  "flag": "🇰🇷", "isoCode": "kr", "group": "Grupo A" }
+      ]
+    },
+    {
+      "id": 3, "name": "Bombo 3", "description": "Selecciones emergentes", "color": "#CD7F32",
+      "teams": [
+        { "id": "par", "name": "Paraguay",        "flag": "🇵🇾", "isoCode": "py",     "group": "Grupo D" },
+        { "id": "can", "name": "Canadá",          "flag": "🇨🇦", "isoCode": "ca",     "group": "Grupo B" },
+        { "id": "irn", "name": "Irán",            "flag": "🇮🇷", "isoCode": "ir",     "group": "Grupo G" },
+        { "id": "cze", "name": "República Checa", "flag": "🇨🇿", "isoCode": "cz",     "group": "Grupo A" },
+        { "id": "bih", "name": "Bosnia",          "flag": "🇧🇦", "isoCode": "ba",     "group": "Grupo B" },
+        { "id": "alg", "name": "Argelia",         "flag": "🇩🇿", "isoCode": "dz",     "group": "Grupo J" },
+        { "id": "gha", "name": "Ghana",           "flag": "🇬🇭", "isoCode": "gh",     "group": "Grupo L" },
+        { "id": "egy", "name": "Egipto",          "flag": "🇪🇬", "isoCode": "eg",     "group": "Grupo G" },
+        { "id": "tun", "name": "Túnez",           "flag": "🇹🇳", "isoCode": "tn",     "group": "Grupo F" },
+        { "id": "civ", "name": "Costa de Marfil", "flag": "🇨🇮", "isoCode": "ci",     "group": "Grupo E" },
+        { "id": "rsa", "name": "Sudáfrica",       "flag": "🇿🇦", "isoCode": "za",     "group": "Grupo A" },
+        { "id": "sco", "name": "Escocia",         "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "isoCode": "gb-sct", "group": "Grupo C" }
+      ]
+    },
+    {
+      "id": 4, "name": "Bombo 4", "description": "Clasificados por confederación", "color": "#5B9BD5",
+      "teams": [
+        { "id": "qat", "name": "Catar",         "flag": "🇶🇦", "isoCode": "qa", "group": "Grupo B" },
+        { "id": "hai", "name": "Haití",         "flag": "🇭🇹", "isoCode": "ht", "group": "Grupo C" },
+        { "id": "aus", "name": "Australia",     "flag": "🇦🇺", "isoCode": "au", "group": "Grupo D" },
+        { "id": "cur", "name": "Curazao",       "flag": "🇨🇼", "isoCode": "cw", "group": "Grupo E" },
+        { "id": "nzl", "name": "Nueva Zelanda", "flag": "🇳🇿", "isoCode": "nz", "group": "Grupo G" },
+        { "id": "cpv", "name": "Cabo Verde",    "flag": "🇨🇻", "isoCode": "cv", "group": "Grupo H" },
+        { "id": "ksa", "name": "Arabia Saudita","flag": "🇸🇦", "isoCode": "sa", "group": "Grupo H" },
+        { "id": "irq", "name": "Irak",          "flag": "🇮🇶", "isoCode": "iq", "group": "Grupo I" },
+        { "id": "jor", "name": "Jordania",      "flag": "🇯🇴", "isoCode": "jo", "group": "Grupo J" },
+        { "id": "cgo", "name": "Congo",         "flag": "🇨🇬", "isoCode": "cg", "group": "Grupo K" },
+        { "id": "uzb", "name": "Uzbekistán",    "flag": "🇺🇿", "isoCode": "uz", "group": "Grupo K" },
+        { "id": "pan", "name": "Panamá",        "flag": "🇵🇦", "isoCode": "pa", "group": "Grupo L" }
+      ]
+    }
+  ]
+}
