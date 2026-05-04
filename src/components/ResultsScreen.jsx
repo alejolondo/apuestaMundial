@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useRef } from 'react'
 import { getInitials } from '../utils/draw'
 import styles from './ResultsScreen.module.css'
 
@@ -8,6 +8,12 @@ export default function ResultsScreen({ results, teamsData, participants, onCopy
   const [filter,      setFilter]      = useState('all')
   const [potModal,    setPotModal]    = useState(null)   // pot object | null
   const [repeatModal, setRepeatModal] = useState(false)
+  const gridRef = useRef(null)
+
+  function selectFilter(name) {
+    setFilter(prev => prev === name ? 'all' : name)
+    setTimeout(() => gridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50)
+  }
 
   if (!results.length) return null
 
@@ -71,7 +77,7 @@ export default function ResultsScreen({ results, teamsData, participants, onCopy
           <div className={styles.filterChips}>
             <button
               className={`${styles.filterChip} ${filter === 'all' ? styles.filterActive : ''}`}
-              onClick={() => setFilter('all')}
+              onClick={() => { setFilter('all'); setTimeout(() => gridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50) }}
             >
               Todos
             </button>
@@ -79,7 +85,7 @@ export default function ResultsScreen({ results, teamsData, participants, onCopy
               <button
                 key={r.name}
                 className={`${styles.filterChip} ${filter === r.name ? styles.filterActive : ''}`}
-                onClick={() => setFilter(prev => prev === r.name ? 'all' : r.name)}
+                onClick={() => selectFilter(r.name)}
               >
                 {getInitials(r.name)}
                 <span className={styles.filterChipName}>{r.name}</span>
@@ -89,7 +95,7 @@ export default function ResultsScreen({ results, teamsData, participants, onCopy
         </div>
 
         {/* Results grid */}
-        <div className={`${styles.grid} ${filter !== 'all' ? styles.gridSingle : ''}`}>
+        <div ref={gridRef} className={`${styles.grid} ${filter !== 'all' ? styles.gridSingle : ''}`}>
           {visible.map((r, i) => (
             <div
               key={r.name}
